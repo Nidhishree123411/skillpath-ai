@@ -1,0 +1,10 @@
+node_modules/
+.idea/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+frontend/dist/
+backend/*.db
+backend/*.sqlite*
