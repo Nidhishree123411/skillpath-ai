@@ -8,6 +8,9 @@ import database
 
 
 def create_app():
+    # Initialize database tables and starter data on startup
+    database.init_db()
+
     app = Flask(__name__, static_folder="static", static_url_path="/static")
 
     # Demo password-reset signing key.
